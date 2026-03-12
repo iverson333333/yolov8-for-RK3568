@@ -1,0 +1,14 @@
+*.pt
+*.mp4
+*.avi
+*.jpg
+*.png
+runs/
+yolo_online.py
+yolo_test.py
+yolo_train.py
+yolov8n.pt
+yolo26n.pt
+__pycache__/
+*.pyc
+*.cache

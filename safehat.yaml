@@ -1,0 +1,11 @@
+# 模型训练时使用的yaml配置文件
+# 注意：Ubuntu系统路径分隔符必须是 / ，且绝对路径以 / 开头
+train: /home/lyq/Lyq_User/yolo/css-data/train/images
+val: /home/lyq/Lyq_User/yolo/css-data/valid/images
+test: /home/lyq/Lyq_User/yolo/css-data/test/images
+
+# number of classes
+nc: 10
+
+# class names
+names: [Hardhat, Mask, NO-Hardhat, NO-Mask, NO-Safety Vest, Person, Safety Cone, Safety Vest, machinery, vehicle]
